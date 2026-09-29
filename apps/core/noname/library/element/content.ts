@@ -2779,7 +2779,7 @@ export const Content: Record<string, ContentFuncByAll | ContentFuncsByAll> = {
 		target.$compare(game.createCard(targetResult, "", ""), player, game.createCard(playerResult, "", ""));
 		game.log(target, "选择的策略为", `#g${get.translation(targetResult)}`);
 		game.log(player, "选择的策略为", `#g${get.translation(playerResult)}`);
-		await game.delay(0, lib.config.game_speed == "vvfast" ? 4000 : 1500);
+		await game.delay(0, lib.config.game_speed == "vvfast" ? 4000 : lib.config.game_speed == "vvvfast" ? 0 : 1500);
 
 		const playerResultType = playerResult.slice(6);
 		const targetResultType = targetResult.slice(6);
@@ -6692,7 +6692,7 @@ export const Content: Record<string, ContentFuncByAll | ContentFuncsByAll> = {
 			};
 			await game.doAsyncInOrder(event.cardlist, func, () => 1);
 			player.addTempClass("target");
-			game.delay(0, lib.config.game_speed == "vvfast" ? 4000 : 1000);
+			game.delay(0, lib.config.game_speed == "vvfast" ? 4000 : lib.config.game_speed == "vvvfast" ? 0 : 1000);
 		},
 		async (event, trigger, player) => {
 			event.target = null;
@@ -6914,7 +6914,7 @@ export const Content: Record<string, ContentFuncByAll | ContentFuncsByAll> = {
 			}
 		},
 		async (event, trigger, player) => {
-			await game.delay(0, lib.config.game_speed == "vvfast" ? 4000 : 1500);
+			await game.delay(0, lib.config.game_speed == "vvfast" ? 4000 : lib.config.game_speed == "vvvfast" ? 0 : 1500);
 			await event.trigger("compare");
 		},
 		async (event, trigger, player) => {
@@ -7131,7 +7131,7 @@ export const Content: Record<string, ContentFuncByAll | ContentFuncsByAll> = {
 			event.trigger("compare");
 		},
 		async (event, trigger, player) => {
-			game.delay(0, lib.config.game_speed == "vvfast" ? 4000 : 1500);
+			game.delay(0, lib.config.game_speed == "vvfast" ? 4000 : lib.config.game_speed == "vvvfast" ? 0 : 1500);
 		},
 		async (event, trigger, player) => {
 			event.result = {
@@ -7243,7 +7243,7 @@ export const Content: Record<string, ContentFuncByAll | ContentFuncsByAll> = {
 			await event.trigger("compare");
 		},
 		async (event, trigger, player) => {
-			await game.delay(0, lib.config.game_speed == "vvfast" ? 4000 : 1500);
+			await game.delay(0, lib.config.game_speed == "vvfast" ? 4000 : lib.config.game_speed == "vvvfast" ? 0 : 1500);
 		},
 		async (event, trigger, player) => {
 			event.result = {

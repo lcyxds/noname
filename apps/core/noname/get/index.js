@@ -1503,6 +1503,8 @@ export class Get {
 				return Math.min(max, 0.4 * num);
 			case "vvfast":
 				return Math.min(max, 0.2 * num);
+			case "vvvfast":
+				return Math.min(max, 0 * num);
 			default:
 				return Math.min(max, num);
 		}

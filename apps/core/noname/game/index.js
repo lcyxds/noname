@@ -7327,6 +7327,9 @@ ${e instanceof Error ? e.stack : String(e)}`);
 		if (lib.config.game_speed == "vvfast") {
 			time /= 3;
 		}
+		else if (lib.config.game_speed == "vvvfast") {
+			time /= Infinity;
+		}
 		return _status.pauseManager.setDelay(delay(time));
 	}
 	/**
@@ -7349,6 +7352,9 @@ ${e instanceof Error ? e.stack : String(e)}`);
 				break;
 			case "vvfast":
 				time *= 0.2;
+				break;
+			case "vvvfast":
+				time *= 0;
 				break;
 		}
 		return game.delay(time, time2);

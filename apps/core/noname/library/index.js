@@ -1075,6 +1075,7 @@ export class Library {
 						fast: "较快",
 						vfast: "快",
 						vvfast: "很快",
+						vvvfast: "超光速",
 					},
 					intro: "设置不同游戏操作间的时间间隔",
 				},
