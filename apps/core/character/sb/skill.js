@@ -3541,11 +3541,7 @@ const skills = {
 						}, lose_list);
 						resolve();
 					},
-<<<<<<< HEAD
-					2000 / (lib.config.game_speed == "vvfast" ? 3 : lib.config.game_speed == "vvvfast" ? Infinity : 1)
-=======
-					2000 / (lib.config.game_speed === "vvfast" ? 3 : 1)
->>>>>>> d4ec3c574c4814d72660da77624d56c1ef32c4ea
+					2000 / (lib.config.game_speed === "vvfast" ? 3 : lib.config.game_speed === "vvvfast" ? Infinity : 1)
 				);
 			});
 			if (isMin) {
