@@ -7332,6 +7332,7 @@ export class Library {
 						}
 						var map = get.config("character_three") || lib.choiceThree;
 						ui.create.editor({
+							title: "编辑统率将池",
 							language: "json",
 							value: JSON.stringify(map, null, 2),
 							saveInput: result => {
@@ -7365,6 +7366,7 @@ export class Library {
 						}
 						var map = get.config("character_four") || lib.choiceFour;
 						ui.create.editor({
+							title: "编辑4v4将池",
 							language: "json",
 							value: JSON.stringify(map, null, 2),
 							saveInput: result => {
@@ -7994,6 +7996,7 @@ export class Library {
 						}
 						var map = get.config("character_online") || lib.characterOnline;
 						ui.create.editor({
+							title: "编辑将池",
 							language: "json",
 							value: JSON.stringify(map, null, 2),
 							saveInput: result => {
